@@ -1,6 +1,6 @@
 # Quantumult X 高校科研资源直连规则
 
-面向高校图书馆常见订阅资源的通用分流规则，覆盖中文学术数据库、引文索引平台、综合出版商，以及理工医和人文社科常用资源。每所学校实际购买的数据库不同；规则命中只决定网络走 `direct`，不提供账号、授权或全文访问权限。
+本规则依据[山东大学图书馆数据库导航](https://library.sdu.edu.cn/dataBank/digitalresource.html)列出的资源入口整理，将重复的平台域名合并为 Quantumult X `host-suffix` 规则。中文数据库站点和中国境内镜像不单独列出，依赖现有的 `geoip, cn, direct` 规则。规则命中只决定网络走 `direct`，不提供账号、授权或全文访问权限。
 
 ## 添加到 Quantumult X
 
@@ -15,6 +15,4 @@ https://raw.githubusercontent.com/auuv/quanx-academic-direct/main/academic-direc
 
 ## 网络访问说明
 
-`direct` 表示由当前网络出口直接访问。若校外访问需要学校 VPN、图书馆代理或统一身份认证，请按学校提供的方式连接；是否能访问全文仍由学校订阅和出版平台授权决定。
-
-本规则是通用起始清单，不针对某所高校的采购目录。可根据本校图书馆的数据库列表补充或删除域名。规则采用 Quantumult X 官方示例支持的 `host-suffix, 域名, direct` 格式.
+`direct` 表示由当前网络出口直接访问。校外访问若需要学校 VPN、图书馆代理或 CARSI，请按学校提供的方式连接；是否能访问全文仍由学校订阅和出版平台授权决定。规则采用 Quantumult X 官方示例支持的 `host-suffix, 域名, direct` 格式。
