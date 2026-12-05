@@ -1,8 +1,8 @@
-# Quantumult X direct rules derived from Shandong University Library's database directory.
-# Chinese-hosted platforms are omitted because the existing geoip, cn, direct rule handles them.
-# host-suffix matches the domain and its subdomains.
+# Quantumult X academic resource direct rules
+# Chinese-hosted platforms and China mirrors are omitted; rely on geoip, cn, direct.
+# host-suffix matches the domain and its subdomains. Rules are alphabetized by domain.
 
-# Academic societies and specialist publishers
+host-suffix, academic.oup.com, direct
 host-suffix, acm.org, direct
 host-suffix, acs.org, direct
 host-suffix, aiaa.org, direct
@@ -13,62 +13,57 @@ host-suffix, annualreviews.org, direct
 host-suffix, aps.org, direct
 host-suffix, ascelibrary.org, direct
 host-suffix, asme.org, direct
-host-suffix, ccdc.cam.ac.uk, direct
-host-suffix, eurekaselect.com, direct
-host-suffix, ems.press, direct
-host-suffix, global-sci.org, direct
-host-suffix, ieee.org, direct
-host-suffix, iop.org, direct
-host-suffix, msp.org, direct
-host-suffix, optica.org, direct
-host-suffix, rsc.org, direct
-host-suffix, siam.org, direct
-host-suffix, spiedigitallibrary.org, direct
-host-suffix, theiet.org, direct
-host-suffix, thieme-connect.de, direct
-
-# Multidisciplinary publishers and journals
-host-suffix, cambridge.org, direct
 host-suffix, brill.com, direct
+host-suffix, cambridge.org, direct
+host-suffix, cas.org, direct
+host-suffix, ccdc.cam.ac.uk, direct
+host-suffix, ceicdata.com, direct
+host-suffix, clarivate.com, direct
 host-suffix, degruyter.com, direct
+host-suffix, elsevier.com, direct
 host-suffix, emerald.com, direct
 host-suffix, emeraldinsight.com, direct
-host-suffix, elsevier.com, direct
+host-suffix, ems.press, direct
+host-suffix, engineeringvillage.com, direct
+host-suffix, eurekaselect.com, direct
 host-suffix, frontiersin.org, direct
-host-suffix, nature.com, direct
-host-suffix, nejm.org, direct
-host-suffix, pnas.org, direct
-host-suffix, sagepub.com, direct
-host-suffix, science.org, direct
-host-suffix, sciencemag.org, direct
-host-suffix, sciencedirect.com, direct
-host-suffix, springer.com, direct
-host-suffix, springernature.com, direct
-host-suffix, tandfonline.com, direct
-host-suffix, wiley.com, direct
-host-suffix, academic.oup.com, direct
+host-suffix, gale.com, direct
+host-suffix, galegroup.com, direct
+host-suffix, global-sci.org, direct
+host-suffix, heinonline.org, direct
+host-suffix, iareporter.com, direct
+host-suffix, ieee.org, direct
+host-suffix, iop.org, direct
+host-suffix, j-dac.jp, direct
 host-suffix, jamanetwork.com, direct
 host-suffix, jove.com, direct
 host-suffix, jstor.org, direct
 host-suffix, karger.com, direct
-host-suffix, muse.jhu.edu, direct
-
-# Indexes, library platforms, and research tools
-host-suffix, clarivate.com, direct
-host-suffix, ceicdata.com, direct
-host-suffix, engineeringvillage.com, direct
-host-suffix, gale.com, direct
-host-suffix, galegroup.com, direct
-host-suffix, heinonline.org, direct
-host-suffix, iareporter.com, direct
-host-suffix, j-dac.jp, direct
 host-suffix, mhmedical.com, direct
+host-suffix, msp.org, direct
+host-suffix, muse.jhu.edu, direct
+host-suffix, nature.com, direct
+host-suffix, nejm.org, direct
 host-suffix, oclc.org, direct
+host-suffix, optica.org, direct
 host-suffix, ovid.com, direct
+host-suffix, pnas.org, direct
 host-suffix, proquest.com, direct
-host-suffix, cas.org, direct
+host-suffix, rsc.org, direct
+host-suffix, sagepub.com, direct
+host-suffix, science.org, direct
+host-suffix, sciencedirect.com, direct
+host-suffix, sciencemag.org, direct
 host-suffix, serialssolutions.com, direct
+host-suffix, siam.org, direct
+host-suffix, spiedigitallibrary.org, direct
+host-suffix, springer.com, direct
+host-suffix, springernature.com, direct
+host-suffix, tandfonline.com, direct
+host-suffix, theiet.org, direct
+host-suffix, thieme-connect.de, direct
+host-suffix, thomsonreuters.com, direct
 host-suffix, usmle-easy.com, direct
 host-suffix, webofknowledge.com, direct
 host-suffix, webofscience.com, direct
-host-suffix, thomsonreuters.com, direct
+host-suffix, wiley.com, direct
