@@ -1,58 +1,74 @@
-# Quantumult X academic databases and publishers (direct)
-# Generic list of commonly used platforms; institution subscriptions vary.
-# host-suffix matches the apex domain and its subdomains.
+# Quantumult X direct rules derived from Shandong University Library's database directory.
+# Chinese-hosted platforms are omitted because the existing geoip, cn, direct rule handles them.
+# host-suffix matches the domain and its subdomains.
 
-# Chinese academic databases
-host-suffix, cnki.net, direct
-host-suffix, wanfangdata.com.cn, direct
-host-suffix, cqvip.com, direct
-host-suffix, duxiu.com, direct
-host-suffix, chaoxing.com, direct
+# Academic societies and specialist publishers
+host-suffix, acm.org, direct
+host-suffix, acs.org, direct
+host-suffix, aiaa.org, direct
+host-suffix, aimsciences.org, direct
+host-suffix, aip.org, direct
+host-suffix, ams.org, direct
+host-suffix, annualreviews.org, direct
+host-suffix, aps.org, direct
+host-suffix, ascelibrary.org, direct
+host-suffix, asme.org, direct
+host-suffix, ccdc.cam.ac.uk, direct
+host-suffix, eurekaselect.com, direct
+host-suffix, ems.press, direct
+host-suffix, global-sci.org, direct
+host-suffix, ieee.org, direct
+host-suffix, iop.org, direct
+host-suffix, msp.org, direct
+host-suffix, optica.org, direct
+host-suffix, rsc.org, direct
+host-suffix, siam.org, direct
+host-suffix, spiedigitallibrary.org, direct
+host-suffix, theiet.org, direct
+host-suffix, thieme-connect.de, direct
 
-# Citation indexes and library platforms
-host-suffix, clarivate.com, direct
-host-suffix, clarivate.cn, direct
-host-suffix, webofscience.com, direct
-host-suffix, webofknowledge.com, direct
-host-suffix, scopus.com, direct
-host-suffix, proquest.com, direct
-host-suffix, ebscohost.com, direct
-host-suffix, ebsco.com, direct
-host-suffix, jstor.org, direct
-host-suffix, ncbi.nlm.nih.gov, direct
-
-# General and multidisciplinary publishers
-host-suffix, sciencedirect.com, direct
+# Multidisciplinary publishers and journals
+host-suffix, cambridge.org, direct
+host-suffix, brill.com, direct
+host-suffix, degruyter.com, direct
+host-suffix, emerald.com, direct
+host-suffix, emeraldinsight.com, direct
 host-suffix, elsevier.com, direct
+host-suffix, frontiersin.org, direct
+host-suffix, nature.com, direct
+host-suffix, nejm.org, direct
+host-suffix, pnas.org, direct
+host-suffix, sagepub.com, direct
+host-suffix, science.org, direct
+host-suffix, sciencemag.org, direct
+host-suffix, sciencedirect.com, direct
 host-suffix, springer.com, direct
 host-suffix, springernature.com, direct
-host-suffix, nature.com, direct
-host-suffix, wiley.com, direct
 host-suffix, tandfonline.com, direct
-host-suffix, taylorfrancis.com, direct
-host-suffix, sagepub.com, direct
+host-suffix, wiley.com, direct
 host-suffix, academic.oup.com, direct
-host-suffix, cambridge.org, direct
-host-suffix, degruyter.com, direct
-host-suffix, brill.com, direct
-host-suffix, emerald.com, direct
-host-suffix, informs.org, direct
-host-suffix, annualreviews.org, direct
+host-suffix, jamanetwork.com, direct
+host-suffix, jove.com, direct
+host-suffix, jstor.org, direct
+host-suffix, karger.com, direct
+host-suffix, muse.jhu.edu, direct
 
-# Science, engineering, medicine, and open research platforms
-host-suffix, ieee.org, direct
-host-suffix, acm.org, direct
-host-suffix, aps.org, direct
-host-suffix, aip.org, direct
-host-suffix, scitation.org, direct
-host-suffix, iop.org, direct
-host-suffix, acs.org, direct
-host-suffix, rsc.org, direct
-host-suffix, frontiersin.org, direct
-host-suffix, plos.org, direct
-host-suffix, biomedcentral.com, direct
-host-suffix, bioone.org, direct
-host-suffix, projectmuse.jhu.edu, direct
-host-suffix, dukeupress.edu, direct
-host-suffix, crossref.org, direct
-host-suffix, doi.org, direct
+# Indexes, library platforms, and research tools
+host-suffix, clarivate.com, direct
+host-suffix, ceicdata.com, direct
+host-suffix, engineeringvillage.com, direct
+host-suffix, gale.com, direct
+host-suffix, galegroup.com, direct
+host-suffix, heinonline.org, direct
+host-suffix, iareporter.com, direct
+host-suffix, j-dac.jp, direct
+host-suffix, mhmedical.com, direct
+host-suffix, oclc.org, direct
+host-suffix, ovid.com, direct
+host-suffix, proquest.com, direct
+host-suffix, cas.org, direct
+host-suffix, serialssolutions.com, direct
+host-suffix, usmle-easy.com, direct
+host-suffix, webofknowledge.com, direct
+host-suffix, webofscience.com, direct
+host-suffix, thomsonreuters.com, direct
