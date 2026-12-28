@@ -4,7 +4,7 @@
 
 - 常见 AI 服务域名明确走 `Final`。
 - 中国 IP 由 `geoip, cn, direct` 直连。
-- 国际学术数据库和其他未命中的网站由最后的 `final, Final` 交给代理策略，因此不需要维护一长串学术域名。
+- ScienceDirect、Taylor & Francis 等指定学术平台及相关域名直连，其余未命中的网站由 `final, Final` 交给代理策略。
 - 局域网和私有地址直连。
 
 ## 首次使用
@@ -17,4 +17,4 @@
 
 ## 旧订阅兼容
 
-`academic-direct.list` 已恢复，供原有订阅继续使用。该列表会让所列学术平台直连。使用新版 `quanx-mac.conf` 时，请勿额外启用旧列表，以免覆盖 `Final` 策略。
+`academic-direct.list` 已恢复，供原有订阅继续使用。该列表会让所列学术平台直连。新版 `quanx-mac.conf` 已包含选定平台的直连规则。额外启用旧列表会让更多学术平台直连。
